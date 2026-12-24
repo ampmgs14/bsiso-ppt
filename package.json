@@ -1,0 +1,18 @@
+{
+  "name": "bsiso-ppt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@slidev/cli": "^51.8.2",
+    "@slidev/theme-seriph": "^0.25.0"
+  }
+}

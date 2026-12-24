@@ -1,0 +1,63 @@
+@import url('https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css');
+
+:root {
+  --b1b-blue: #29abca;
+  --b1b-blue-light: #58c4dd;
+  --b1b-red: #e04f43;
+  --b1b-gold: #c98a2e;
+  --b1b-green: #589843;
+  --b1b-ink: #111111;
+  --b1b-muted: #4b5563;
+  --slidev-theme-primary: #29abca;
+}
+
+.slidev-layout,
+.slidev-layout p,
+.slidev-layout li,
+.slidev-layout span,
+.slidev-layout div,
+.slidev-layout table {
+  font-family: 'Computer Modern Serif', 'CMU Serif', 'KaTeX_Main', Georgia, serif !important;
+  color: var(--b1b-ink);
+}
+
+.slidev-layout {
+  background: #ffffff !important;
+  line-height: 1.6;
+}
+
+.slidev-layout h1 {
+  font-family: 'Computer Modern Serif', 'CMU Serif', 'KaTeX_Main', Georgia, serif !important;
+  font-weight: 400 !important;
+  color: var(--b1b-ink) !important;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-family: 'Computer Modern Serif', 'CMU Serif', 'KaTeX_Main', Georgia, serif !important;
+  font-weight: 400 !important;
+  color: var(--b1b-muted) !important;
+}
+
+.slidev-layout code,
+.slidev-layout pre {
+  font-family: 'Computer Modern Typewriter', ui-monospace, monospace !important;
+}
+
+.b1b-blue {
+  color: var(--b1b-blue) !important;
+}
+
+.b1b-red {
+  color: var(--b1b-red) !important;
+}
+
+.b1b-gold {
+  color: var(--b1b-gold) !important;
+}
+
+.b1b-green {
+  color: var(--b1b-green) !important;
+}
