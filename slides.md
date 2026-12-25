@@ -9,3 +9,23 @@ transition: slide-left
 mdc: true
 src: ./slides/intro.md
 ---
+
+---
+src: ./slides/clusters.md
+---
+
+---
+src: ./slides/data.md
+---
+
+---
+src: ./slides/split.md
+---
+
+---
+src: ./slides/scaling.md
+---
+
+---
+src: ./slides/full-grid.md
+---

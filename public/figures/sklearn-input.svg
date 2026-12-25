@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 300">
+  <style>
+    text { font-family: 'Computer Modern Serif', 'CMU Serif', Georgia, serif; }
+  </style>
+  <g transform="translate(10, 68)">
+    <polygon points="10,96 90,96 116,76 36,76" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+    <polygon points="10,74 90,74 116,54 36,54" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+    <polygon points="10,52 90,52 116,32 36,32" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+    <text x="60" y="124" text-anchor="middle" font-size="12" font-weight="600" fill="#111111">1 Event Stack</text>
+    <text x="60" y="140" text-anchor="middle" font-size="11" fill="#555555">(14 × 11 × 21)</text>
+  </g>
+
+  <g transform="translate(136, 128)">
+    <line x1="0" y1="0" x2="46" y2="0" stroke="#111111" stroke-width="1.6"/>
+    <polygon points="52,0 42,-4.5 42,4.5" fill="#111111"/>
+    <text x="24" y="-10" text-anchor="middle" font-size="11" fill="#29abca">reshape</text>
+  </g>
+
+  <g transform="translate(200, 34)">
+    <text x="98" y="-10" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">X (55 × 3,234)</text>
+    <rect x="0" y="0" width="196" height="214" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+
+    <rect x="8" y="12" width="52" height="22" rx="2" fill="#eaf7fb" stroke="#29abca" stroke-width="1"/>
+    <rect x="66" y="12" width="52" height="22" rx="2" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1"/>
+    <text x="128" y="27" text-anchor="middle" font-size="12" fill="#666666">…</text>
+    <rect x="136" y="12" width="52" height="22" rx="2" fill="#eaf7fb" stroke="#29abca" stroke-width="1"/>
+    <text x="34" y="27" text-anchor="middle" font-size="10" fill="#111111">Day −14</text>
+    <text x="92" y="27" text-anchor="middle" font-size="10" fill="#111111">Day −13</text>
+    <text x="162" y="27" text-anchor="middle" font-size="10" fill="#111111">Day −1</text>
+
+    <rect x="8" y="44" width="180" height="20" rx="2" fill="#f3fbfd" stroke="#58c4dd" stroke-width="0.9"/>
+    <text x="98" y="58" text-anchor="middle" font-size="10.5" fill="#555555">Event 2 · 3,234 OLR values</text>
+
+    <rect x="8" y="74" width="180" height="20" rx="2" fill="#f3fbfd" stroke="#58c4dd" stroke-width="0.9"/>
+    <text x="98" y="88" text-anchor="middle" font-size="10.5" fill="#555555">Event 3 · 3,234 OLR values</text>
+
+    <text x="98" y="126" text-anchor="middle" font-size="16" fill="#888888">⋮</text>
+
+    <rect x="8" y="150" width="180" height="20" rx="2" fill="#f3fbfd" stroke="#58c4dd" stroke-width="0.9"/>
+    <text x="98" y="164" text-anchor="middle" font-size="10.5" fill="#555555">Event 54 · 3,234 OLR values</text>
+
+    <rect x="8" y="180" width="180" height="20" rx="2" fill="#eaf7fb" stroke="#29abca" stroke-width="0.9"/>
+    <text x="98" y="194" text-anchor="middle" font-size="10.5" fill="#555555">Event 55 · 3,234 OLR values</text>
+
+    <text x="98" y="236" text-anchor="middle" font-size="11.5" fill="#555555">rows: 55 events · cols: 3,234 OLR</text>
+  </g>
+
+  <g transform="translate(412, 34)">
+    <text x="28" y="-10" text-anchor="middle" font-size="13" font-weight="600" fill="#111111">y (55)</text>
+    <rect x="0" y="0" width="56" height="214" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+    <rect x="8" y="12" width="40" height="22" rx="2" fill="#eaf7fb" stroke="#29abca" stroke-width="1"/>
+    <text x="28" y="27" text-anchor="middle" font-size="11" fill="#29abca">0</text>
+    <rect x="8" y="44" width="40" height="20" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+    <text x="28" y="58" text-anchor="middle" font-size="11" fill="#111111">1</text>
+    <rect x="8" y="74" width="40" height="20" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+    <text x="28" y="88" text-anchor="middle" font-size="11" fill="#111111">1</text>
+    <text x="28" y="126" text-anchor="middle" font-size="16" fill="#888888">⋮</text>
+    <rect x="8" y="150" width="40" height="20" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+    <text x="28" y="164" text-anchor="middle" font-size="11" fill="#111111">1</text>
+    <rect x="8" y="180" width="40" height="20" rx="2" fill="#eaf7fb" stroke="#29abca" stroke-width="1"/>
+    <text x="28" y="194" text-anchor="middle" font-size="11" fill="#29abca">0</text>
+    <text x="28" y="236" text-anchor="middle" font-size="11.5" fill="#555555">0 / 1</text>
+  </g>
+</svg>

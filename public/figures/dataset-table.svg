@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 315">
+  <style>
+    text { font-family: 'Computer Modern Serif', 'CMU Serif', Georgia, serif; }
+  </style>
+  <g transform="translate(24, 24)">
+    <g transform="translate(0, 0)">
+      <polygon points="10,72 86,72 110,54 34,54" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,60 86,60 110,42 34,42" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+      <polygon points="10,48 86,48 110,30 34,30" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,36 86,36 110,18 34,18" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="60" y="92" text-anchor="middle" font-size="11.5" fill="#111111">Event 1 · 1979-06-01</text>
+      <rect x="24" y="100" width="72" height="20" rx="3" fill="#eaf7fb" stroke="#29abca" stroke-width="1.1"/>
+      <text x="60" y="114" text-anchor="middle" font-size="11" fill="#29abca">Slow (0)</text>
+    </g>
+
+    <g transform="translate(148, 0)">
+      <polygon points="10,72 86,72 110,54 34,54" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,60 86,60 110,42 34,42" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+      <polygon points="10,48 86,48 110,30 34,30" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,36 86,36 110,18 34,18" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="60" y="92" text-anchor="middle" font-size="11.5" fill="#111111">Event 2 · 1981-07-15</text>
+      <rect x="24" y="100" width="72" height="20" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+      <text x="60" y="114" text-anchor="middle" font-size="11" fill="#111111">Fast (1)</text>
+    </g>
+
+    <g transform="translate(296, 0)">
+      <polygon points="10,72 86,72 110,54 34,54" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,60 86,60 110,42 34,42" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+      <polygon points="10,48 86,48 110,30 34,30" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,36 86,36 110,18 34,18" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="60" y="92" text-anchor="middle" font-size="11.5" fill="#111111">Event 3 · 1982-07-01</text>
+      <rect x="24" y="100" width="72" height="20" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+      <text x="60" y="114" text-anchor="middle" font-size="11" fill="#111111">Fast (1)</text>
+    </g>
+
+    <g transform="translate(0, 144)">
+      <polygon points="10,72 86,72 110,54 34,54" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,60 86,60 110,42 34,42" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+      <polygon points="10,48 86,48 110,30 34,30" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,36 86,36 110,18 34,18" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="60" y="92" text-anchor="middle" font-size="11.5" fill="#111111">Event 54 · 2019-08-14</text>
+      <rect x="24" y="100" width="72" height="20" rx="3" fill="#ffffff" stroke="#111111" stroke-width="1.1"/>
+      <text x="60" y="114" text-anchor="middle" font-size="11" fill="#111111">Fast (1)</text>
+    </g>
+
+    <g transform="translate(148, 144)">
+      <circle cx="42" cy="52" r="3" fill="#888888"/>
+      <circle cx="60" cy="52" r="3" fill="#888888"/>
+      <circle cx="78" cy="52" r="3" fill="#888888"/>
+      <text x="60" y="88" text-anchor="middle" font-size="12" fill="#555555">55 total stacks</text>
+      <text x="60" y="106" text-anchor="middle" font-size="11" fill="#29abca">(55, 14, 11, 21)</text>
+    </g>
+
+    <g transform="translate(296, 144)">
+      <polygon points="10,72 86,72 110,54 34,54" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,60 86,60 110,42 34,42" fill="#f3fbfd" stroke="#58c4dd" stroke-width="1.1"/>
+      <polygon points="10,48 86,48 110,30 34,30" fill="#eaf7fb" stroke="#29abca" stroke-width="1.2"/>
+      <polygon points="10,36 86,36 110,18 34,18" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+      <text x="60" y="92" text-anchor="middle" font-size="11.5" fill="#111111">Event 55 · 2022-06-01</text>
+      <rect x="24" y="100" width="72" height="20" rx="3" fill="#eaf7fb" stroke="#29abca" stroke-width="1.1"/>
+      <text x="60" y="114" text-anchor="middle" font-size="11" fill="#29abca">Slow (0)</text>
+    </g>
+  </g>
+</svg>
