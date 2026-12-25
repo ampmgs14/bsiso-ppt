@@ -2,6 +2,7 @@
   <style>
     text { font-family: 'Computer Modern Serif', 'CMU Serif', Georgia, serif; }
   </style>
+
   <g transform="translate(16, 16)">
     <text x="0" y="16" font-size="13" font-weight="600" fill="#29abca">1. Grid / Stack Overlay (element-wise)</text>
 
